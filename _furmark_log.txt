@@ -1,0 +1,71 @@
+(00:10:28)	FurMark 2.11.0.4 (build: Oct 27 2026@09:52:58)
+(00:10:28)	(c)2007-2026 Geeks3D
+(00:10:28)	homepage: https://www.geeks3d.com/furmark/
+(00:10:28)	discord server : https://geeks3d.com/discord/
+(00:10:28)	FurMark (GeeXLab engine) initialization...
+(00:10:28)	command line: /home/pc/Downloads/FurMark_linux64/furmark --demo furmark-gl --width 1920 --height 1080 --furmark-bfc 0 --furmark-bkg-img-id 0 
+(00:10:28)	FurMark home directory: /home/pc/Downloads/FurMark_linux64/
+(00:10:28)	[stb] STB image loader. Supported formats: *.JPEG, *.PNG, *.TGA, *.BMP, *.PSD, *.GIF, *.HDR, *.PIC
+(00:10:28)	[tinyexr] EXR image loader.
+(00:10:28)	[lib3ds] Lib3ds loader (core plugin).
+(00:10:28)	[ObjLoaderV1] OBJ 3D loader (core plugin).
+(00:10:28)	[ObjLoaderV2] OBJ loader based on Tiny OBJ Loader (core plugin).
+(00:10:28)	[STL] STL (StereoLithography) 3D loader (core plugin).
+(00:10:28)	[glTF] glTF 3D loader (core plugin).
+(00:10:28)	[SQLite3] SQLite3 version 3.54.1
+(00:10:28)	GraphX Core 0.62.1.0 (codename: Dirac) initialization ok.
+(00:10:28)	Linux information:
+(00:10:28)	- sysname: Linux
+(00:10:28)	- release: 7.0.0-44-generic
+(00:10:28)	- version: #44~24.04.1-Ubuntu SMP PREEMPT_DYNAMIC Tue Nov 10 20:33:11 UTC 2
+(00:10:28)	- machine: x86_64
+(00:10:28)	HW platform type: PC
+(00:10:28)	SW platform type: Linux 7.0.0-44-generic 64-bit
+(00:10:28)	FurMark is launched with admin (root) rights.
+(00:10:28)	[GpuMonitor] Linux x86_64 - CPU name: Intel(R) Core(TM) i9-14900HX, CPU speed: 1299MHz, RAM: 31857MB
+(00:10:28)	[GpuMonitor] Operating system detected: Linux 7.0.0-44-generic 64-bit
+(00:10:28)	[GpuMonitor] NVIDIA CUDA library detected.
+(00:10:28)	[GpuMonitor]   - ROP counter (from driver): 48
+(00:10:28)	[GpuMonitor] Num GPUs detected: 1
+(00:10:28)	[GpuMonitor] > GPU0
+(00:10:28)	[GpuMonitor]   - name: GeForce RTX 4060 Laptop GPU
+(00:10:28)	[GpuMonitor]   - PCI codes: 0x10DE-0x28E0
+(00:10:28)	[GpuMonitor]   - Bus ID: 1
+(00:10:28)	[GpuMonitor]   - core temperature: 52 degC
+(00:10:28)	FurMark (GeeXLab engine) started ok.
+(00:10:28)	Display size: width=2560, height=1600
+(00:10:28)	Display size in mm: width=351, height=221
+(00:10:28)	X11 DPI scaling detected: 100%
+(00:10:28)	X11 window resolution: 1920x1080
+(00:10:28)	[OpenGL] GLX version: 1.4
+(00:10:28)	[OpenGL] GLX_VENDOR (srv): NVIDIA Corporation
+(00:10:28)	[OpenGL] GLX_VERSION (svr): 1.4
+(00:10:28)	[OpenGL] GLX_VENDOR (client): NVIDIA Corporation
+(00:10:28)	[OpenGL] GLX_VERSION (client): 1.4
+(00:10:28)	[OpenGL] GLX_RENDERER_VENDOR_ID_MESA: 0
+(00:10:28)	[OpenGL] GLX_RENDERER_DEVICE_ID_MESA: 0
+(00:10:28)	[OpenGL] GLX_RENDERER_VERSION_MESA: 0.0.0
+(00:10:28)	[OpenGL] GLX_RENDERER_ACCELERATED_MESA: 0
+(00:10:28)	[OpenGL] GLX_RENDERER_VIDEO_MEMORY_MESA: 0 MB
+(00:10:28)	[OpenGL] GLX_RENDERER_UNIFIED_MEMORY_ARCHITECTURE_MESA: NO
+(00:10:28)	GL_RENDERER: NVIDIA GeForce RTX 4060 Laptop GPU/PCIe/SSE2
+(00:10:28)	GL_VENDOR: NVIDIA Corporation
+(00:10:28)	GL_VERSION: 3.2.0 NVIDIA 580.196.11
+(00:10:28)	GL_SHADING_LANGUAGE_VERSION: 1.50 NVIDIA via Cg compiler
+(00:10:28)	OpenGL version detected: 3.2
+(00:10:28)	OpenGL extensions: 401
+(00:10:28)	[ArtifactScanner] Artifact scanner for GPU stability checking.
+(00:10:38)	[ Demo Quick Stats ]
+(00:10:38)	- demo                 : FurMark (GL) (built-in: YES)
+(00:10:38)	- renderer             : NVIDIA GeForce RTX 4060 Laptop GPU/PCIe/SSE2
+(00:10:38)	- 3D API               : OpenGL 3.2.0 NVIDIA 580.196.11
+(00:10:38)	- resolution           : 1920x1080
+(00:10:38)	- antialiasing         : Off
+(00:10:38)	- frames               : 579
+(00:10:38)	- duration             : 9699 ms (0d 00:00:09)
+(00:10:38)	- FPS (min/avg/max)    : 57 / 60 / 61
+(00:10:38)	- GPU 0: GeForce RTX 4060 Laptop GPU [10DE-28E0]
+(00:10:38)	  .max temperature: 63°C
+(00:10:39)	FurMark (GeeXLab engine) is shutting down...
+(00:10:39)	GraphX Core stopped ok.
+(00:10:39)	FurMark (GeeXLab engine) shutdown ok.

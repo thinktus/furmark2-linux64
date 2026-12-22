@@ -1,0 +1,106 @@
+00:10:22(0000001)	[info ]	GeeXLab Player v0.67.2.0
+00:10:22(0000002)	[info ]	Build date: Oct 31 2026@10:06:59
+00:10:22(0000003)	[info ]	Scriptable Proto-Engine (Lua, Python, GLSL, OpenGL, Vulkan)
+00:10:22(0000004)	[info ]	(C)2009-2026 Geeks3D
+00:10:22(0000005)	[info ]	Homepage: https://geeks3d.com/geexlab/
+00:10:22(0000006)	[info ]	Discord server: https://www.geeks3d.com/discord/
+00:10:22(0000007)	[info ]	GeeXLab Player is starting up...
+00:10:22(0000008)	[info ]	GeeXLab Player is launched with admin (root) rights.
+00:10:22(0000009)	[info ]	[stb] STB image loader. Supported formats: *.JPEG, *.PNG, *.TGA, *.BMP, *.PSD, *.GIF, *.HDR, *.PIC
+00:10:22(0000010)	[info ]	[tinyexr] EXR image loader.
+00:10:22(0000011)	[info ]	[lib3ds] Lib3ds loader (core plugin).
+00:10:22(0000012)	[info ]	[ObjLoaderV1] OBJ 3D loader (core plugin).
+00:10:22(0000013)	[info ]	[ObjLoaderV2] OBJ loader based on Tiny OBJ Loader (core plugin).
+00:10:22(0000014)	[info ]	[STL] STL (StereoLithography) 3D loader (core plugin).
+00:10:22(0000015)	[info ]	[glTF] glTF 3D loader (core plugin).
+00:10:22(0000016)	[info ]	[SQLite3] SQLite3 version 3.54.1
+00:10:22(0000017)	[info ]	GraphX Core 0.62.1.0 (codename: Dirac) initialization ok.
+00:10:22(0000018)	[info ]	GeeXLab home directory: /home/pc/Downloads/FurMark_linux64/
+00:10:22(0000019)	[info ]	HW platform type: PC
+00:10:22(0000020)	[info ]	Linux information:
+00:10:22(0000021)	[info ]	- sysname: Linux
+00:10:22(0000022)	[info ]	- release: 7.0.0-44-generic
+00:10:22(0000023)	[info ]	- version: #44~24.04.1-Ubuntu SMP PREEMPT_DYNAMIC Tue Nov 10 20:33:11 UTC 2
+00:10:22(0000024)	[info ]	- machine: x86_64
+00:10:22(0000025)	[info ]	display server detected: x11
+00:10:22(0000026)	[info ]	SW platform type: Linux 7.0.0-44-generic 64-bit
+00:10:22(0000027)	[info ]	Command line: ./FurMark_GUI 
+00:10:22(0000028)	[info ]	Plugins search path: /home/pc/Downloads/FurMark_linux64/dylibs/;/home/pc/Downloads/FurMark_linux64/dylibs/physx5/;/home/pc/Downloads/FurMark_linux64/dylibs/physx4/;/home/pc/Downloads/FurMark_linux64/dylibs/physx3/;/home/pc/Downloads/FurMark_linux64/dylibs/ffmpeg/;/home/pc/Downloads/FurMark_linux64/dylibs/assimp/;/home/pc/Downloads/FurMark_linux64/dylibs/imagemagick/;/home/pc/Downloads/FurMark_linux64/dylibs/fmod/;/home/pc/Downloads/FurMark_linux64/dylibs/python/;/home/pc/Downloads/FurMark_linux64/dylibs/flex/;/home/pc/Downloads/FurMark_linux64/dylibs/freeimage/;/home/pc/Downloads/FurMark_linux64/dylibs/openvr/;/home/pc/Downloads/FurMark_linux64/dylibs/leap/;/home/pc/Downloads/FurMark_linux64/dylibs/anttweakbar/;
+00:10:22(0000029)	[info ]	App directory: /home/pc/Downloads/FurMark_linux64/
+00:10:22(0000030)	[info ]	Scripting libs directory: /home/pc/Downloads/FurMark_linux64/libs/
+00:10:22(0000031)	[info ]	[GpuMonitor] Linux x86_64 - CPU name: Intel(R) Core(TM) i9-14900HX, CPU speed: 800MHz, RAM: 31857MB
+00:10:22(0000032)	[info ]	[GpuMonitor] Operating system detected: Linux 7.0.0-44-generic 64-bit
+00:10:22(0000033)	[info ]	[GpuMonitor] NVIDIA CUDA library detected.
+00:10:22(0000034)	[info ]	[GpuMonitor]   - ROP counter (from driver): 48
+00:10:22(0000035)	[info ]	[GpuMonitor] Num GPUs detected: 1
+00:10:22(0000036)	[info ]	[GpuMonitor] > GPU0
+00:10:22(0000037)	[info ]	[GpuMonitor]   - name: GeForce RTX 4060 Laptop GPU
+00:10:22(0000038)	[info ]	[GpuMonitor]   - PCI codes: 0x10DE-0x28E0
+00:10:22(0000039)	[info ]	[GpuMonitor]   - Bus ID: 1
+00:10:22(0000040)	[info ]	[GpuMonitor]   - core temperature: 50 degC
+00:10:22(0000041)	[info ]	================================================================================
+00:10:22(0000042)	[info ]	Display size: width=2560, height=1600
+00:10:22(0000043)	[info ]	Display size in mm: width=351, height=221
+00:10:22(0000044)	[info ]	...
+00:10:23(0000045)	[info ]	[OpenGL] GLX version: 1.4
+00:10:23(0000046)	[info ]	[OpenGL] GLX_VENDOR (srv): NVIDIA Corporation
+00:10:23(0000047)	[info ]	[OpenGL] GLX_VERSION (svr): 1.4
+00:10:23(0000048)	[info ]	[OpenGL] GLX_VENDOR (client): NVIDIA Corporation
+00:10:23(0000049)	[info ]	[OpenGL] GLX_VERSION (client): 1.4
+00:10:23(0000050)	[info ]	[OpenGL] GLX_RENDERER_VENDOR_ID_MESA: 0
+00:10:23(0000051)	[info ]	[OpenGL] GLX_RENDERER_DEVICE_ID_MESA: 0
+00:10:23(0000052)	[info ]	[OpenGL] GLX_RENDERER_VERSION_MESA: 0.0.0
+00:10:23(0000053)	[info ]	[OpenGL] GLX_RENDERER_ACCELERATED_MESA: 0
+00:10:23(0000054)	[info ]	[OpenGL] GLX_RENDERER_VIDEO_MEMORY_MESA: 0 MB
+00:10:23(0000055)	[info ]	[OpenGL] GLX_RENDERER_UNIFIED_MEMORY_ARCHITECTURE_MESA: NO
+00:10:23(0000056)	[info ]	Geeks3D FurMark - demo started with an OpenGL 4.6 context.
+00:10:23(0000057)	[info ]	Quick OpenGL information (use /glinfo for more limits):
+00:10:23(0000058)	[info ]	GL_RENDERER: NVIDIA GeForce RTX 4060 Laptop GPU/PCIe/SSE2
+00:10:23(0000059)	[info ]	GL_VENDOR: NVIDIA Corporation
+00:10:23(0000060)	[info ]	GL_VERSION: 4.6.0 NVIDIA 580.196.11
+00:10:23(0000061)	[info ]	GL_SHADING_LANGUAGE_VERSION: 4.60 NVIDIA
+00:10:23(0000062)	[info ]	OpenGL version detected: 4.6
+00:10:23(0000063)	[info ]	OpenGL extensions: 402
+00:10:23(0000064)	[info ]	OpenGL hardware limits:
+00:10:23(0000065)	[info ]	  GL_MAX_VERTEX_ATTRIBS: 16
+00:10:23(0000066)	[info ]	  GL_MAX_VERTEX_UNIFORM_COMPONENTS: 4096
+00:10:23(0000067)	[info ]	  GL_MAX_FRAGMENT_UNIFORM_COMPONENTS: 4096
+00:10:23(0000068)	[info ]	  GL_MAX_TEXTURE_SIZE: 32768
+00:10:23(0000069)	[info ]	  GL_MAX_VIEWPORT_DIMS: 32768 32768
+00:10:23(0000070)	[info ]	  GL_MAX_TEXTURE_IMAGE_UNITS: 32
+00:10:23(0000071)	[info ]	  GL_MAX_COMBINED_TEXTURE_IMAGE_UNITS: 192
+00:10:23(0000072)	[info ]	Render window (Geeks3D FurMark) initialized (renderer type: OpenGL)
+00:10:23(0000073)	[info ]	[Lua] Lua version: Lua 5.5.1
+00:10:23(0000074)	[info ]	[Lua] LuaFileSystem initialized ok.
+00:10:23(0000075)	[info ]	[Lua] LuaSocket core initialized ok.
+00:10:23(0000076)	[info ]	[Lua] Mime core initialized ok.
+00:10:23(0000077)	[info ]	[Lua] LuaSQL SQLite3 driver initialized ok.
+00:10:23(0000078)	[info ]	[Lua] initialization ok.
+00:10:23(0000079)	[info ]	Scene compilation: SUCCESS.
+00:10:23(0000080)	[info ]	screen size detected: 2560 x 1600
+00:10:23(0000081)	[info ]	FurMark 2.11.0.4 is starting up...
+00:10:23(0000082)	[info ]	DPI scale: -1.0
+00:10:23(0000083)	[info ]	Checking for new version...
+00:10:23(0000084)	[info ]	Your version is up to date
+00:10:23(0000085)	[info ]	[Vulkan2] Vulkan renderer plugin (Windows, Linux)
+00:10:23(0000086)	[info ]	[Vulkan2] instance API version: 4198400 (Vulkan 1.1)
+00:10:23(0000087)	[info ]	[Vulkan2] [ GPU 0 ]--------------------------------------
+00:10:23(0000088)	[info ]	[Vulkan2] - name: NVIDIA GeForce RTX 4060 Laptop GPU
+00:10:23(0000089)	[info ]	[Vulkan2] - PCI-ID: 10DE-28E0
+00:10:23(0000090)	[info ]	[Vulkan2] - NVIDIA driver version: 580.196_11.0
+00:10:23(0000091)	[info ]	[Vulkan2] - Vulkan API version: 1.4.312
+00:10:23(0000092)	[info ]	[Vulkan2] - Device extensions: 252
+00:10:23(0000093)	[info ]	[Vulkan2] [ GPU 1 ]--------------------------------------
+00:10:23(0000094)	[info ]	[Vulkan2] - name: llvmpipe (LLVM 20.1.2, 256 bits)
+00:10:23(0000095)	[info ]	[Vulkan2] - PCI-ID: 10005-   0
+00:10:23(0000096)	[info ]	[Vulkan2] - Vulkan API version: 1.4.318
+00:10:23(0000097)	[info ]	[Vulkan2] - Device extensions: 161
+00:10:23(0000098)	[info ]	- GPU 0: GeForce RTX 4060 Laptop GPU
+00:10:23(0000099)	[info ]	scripts INIT execution: OK.
+00:10:28(0000100)	[info ]	/home/pc/Downloads/FurMark_linux64/furmark --demo furmark-gl --width 1920 --height 1080 --furmark-bfc 0 --furmark-bkg-img-id 0
+00:10:40(0000101)	[info ]	Scene statistics:
+00:10:40(0000102)	[info ]	- 155 frames rendered during 16.500 seconds
+00:10:40(0000103)	[info ]	- average framerate: 9.4 FPS
+00:10:40(0000104)	[info ]	Stopping GeeXLab Player...
+00:10:41(0000105)	[info ]	GraphX Core stopped ok.
+00:10:41(0000106)	[info ]	Exit from GeeXLab Player.
